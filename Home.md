@@ -21,7 +21,7 @@ Before pushing you have to complete Step-3 and Step-4
 
 ### Step-3 Edit `.gitignore`
 
-You have to create the [GitHub Visual Studio ignore template](https://github.com/github/gitignore/blob/master/VisualStudio.gitignore), you’ll need to change it to not ignore ClickOnce outputs. This may be as simple as deleting “`publish/`” from the [GitHub Visual Studio ignore template](https://github.com/github/gitignore/blob/master/VisualStudio.gitignore) or you’ll have to explicitly allow the publish directory for the specific repo you want to deploy by adding this line: `!publish/` (Just add the bang to the beginning of the existing line.). More details about [Ignoring files](https://help.github.com/articles/ignoring-files/). 
+You have to create the [GitHub Visual Studio ignore template](https://github.com/github/gitignore/blob/master/VisualStudio.gitignore), you’ll need to change it to not ignore ClickOnce outputs. This may be as simple as deleting “`publish/`” from the [GitHub Visual Studio ignore template](https://github.com/github/gitignore/blob/master/VisualStudio.gitignore) or you’ll have to explicitly allow the publish directory for the specific repo you want to deploy by adding this line: `!publish/` (Just add the bang to the beginning of the existing line.). More details about [Ignoring files](https://help.github.com/articles/ignoring-files/) and creating `.gitignore` file click [here](https://github.com/summoncse/ClickOnceOnGitHb/wiki/Troubleshooting).
 
 ### Step-4 Edit `.gitattributes`
 
